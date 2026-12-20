@@ -26,10 +26,10 @@ vendor 进本项目**（path 依赖，非 shell 调外部二进制），只暴�
 ## 目录
 
 ```
-src/           精简 CLI (main.rs: convert / probe)
-crates/        vendored XDRemux v1.5.0 引擎 (12 crates, 去掉原 CLI)
-aba_research/  ABA 逆向研究代码 (0xC0DE 植入 / graft 重建; 研究用, 不参与主 CLI)
-../OPPOXDR2APPLEHDR.md   格式解剖与 ABA 研究文档 (只保留文档结论)
+src/                 精简 CLI (main.rs: convert / probe)
+crates/              vendored XDRemux v1.5.0 引擎 (12 crates, 去掉原 CLI)
+OPPOXDR2APPLEHDR.md  ABA 逆向研究分析文档 (0xC0DE 方案/格式解剖/验收记录)
+OPPOXDR2APPLEHDR.md   格式解剖与 ABA 研究文档 (逆向分析结论, 唯一保留物)
 ```
 
 ## 验收记录（2026-12-20, 测试图 IMG_2025-10-02_11h30m36s368.heic）

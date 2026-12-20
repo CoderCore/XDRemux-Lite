@@ -1,0 +1,11 @@
+[package]
+name = "xdremux-hdr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+xdremux-metadata = { path = "../xdremux-metadata" }
+
+[lints]
+workspace = true

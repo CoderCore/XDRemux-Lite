@@ -1,0 +1,13 @@
+[package]
+name = "xdremux-heif"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+xdremux-format = { path = "../xdremux-format" }
+xdremux-metadata = { path = "../xdremux-metadata" }
+
+[lints]
+workspace = true

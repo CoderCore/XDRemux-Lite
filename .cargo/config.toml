@@ -1,0 +1,13 @@
+# brew 的 pkgconf 不在默认 PATH, libheif-sys 构建需要它
+[env]
+PKG_CONFIG = "/opt/homebrew/bin/pkgconf"
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source."git+https://github.com/21Z121Z1/LibLivePhoto?rev=9328a0502bb2318b05d255ed83652c7d7c7d3b4c"]
+git = "https://github.com/21Z121Z1/LibLivePhoto"
+rev = "9328a0502bb2318b05d255ed83652c7d7c7d3b4c"
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor"

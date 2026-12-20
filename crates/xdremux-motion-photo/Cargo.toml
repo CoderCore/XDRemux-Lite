@@ -1,0 +1,16 @@
+[package]
+name = "xdremux-motion-photo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+liblivephoto = { git = "https://github.com/21Z121Z1/LibLivePhoto", rev = "9328a0502bb2318b05d255ed83652c7d7c7d3b4c", features = ["xdremux-compat"] }
+xdremux-format = { path = "../xdremux-format" }
+tempfile = "=3.27.0"
+
+[dev-dependencies]
+serde_json = "1.0"
+
+[lints]
+workspace = true

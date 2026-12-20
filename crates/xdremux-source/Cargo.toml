@@ -1,0 +1,13 @@
+[package]
+name = "xdremux-source"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+xdremux-container = { path = "../xdremux-container" }
+xdremux-motion-photo = { path = "../xdremux-motion-photo" }
+
+[lints]
+workspace = true

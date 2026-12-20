@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    ".",
+    "aba_research",
+    "crates/xdremux-format",
+    "crates/xdremux-metadata",
+    "crates/xdremux-hdr",
+    "crates/xdremux-container",
+    "crates/xdremux-heif",
+    "crates/xdremux-motion-photo",
+    "crates/xdremux-classification",
+    "crates/xdremux-source",
+    "crates/xdremux-engine",
+    "crates/xdremux-codec",
+    "crates/xdremux-infer",
+    "crates/xdremux-runtime",
+]
+
+[workspace.package]
+version = "1.5.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# 根包 = 精简 CLI
+[package]
+name = "oppoxdr2hdr"
+version = "0.2.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[dependencies]
+xdremux-runtime = { path = "crates/xdremux-runtime" }
+xdremux-engine = { path = "crates/xdremux-engine" }
+xdremux-classification = { path = "crates/xdremux-classification" }
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,11 @@
+[package]
+name = "xdremux-container"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json = "1.0"
+
+[lints]
+workspace = true
